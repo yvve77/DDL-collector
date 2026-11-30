@@ -1613,8 +1613,9 @@
     "start": null,
     "allday": false,
     "end": null,
-    "completed": false,
-    "opens": null
+    "completed": true,
+    "opens": null,
+    "completedAt": "2026-11-30T04:44:25.191Z"
   },
   "danc_340_project_3_final_synthesis_draft__20261129_2359": {
     "id": "danc_340_project_3_final_synthesis_draft__20261129_2359",
@@ -1627,8 +1628,9 @@
     "start": null,
     "allday": false,
     "end": null,
-    "completed": false,
-    "opens": null
+    "completed": true,
+    "opens": null,
+    "completedAt": "2026-11-30T04:44:20.497Z"
   },
   "danc_340_module_8_quiz__20261213_2359": {
     "id": "danc_340_module_8_quiz__20261213_2359",
