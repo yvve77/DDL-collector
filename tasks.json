@@ -610,8 +610,9 @@
     "start": null,
     "allday": false,
     "end": null,
-    "completed": false,
-    "opens": null
+    "completed": true,
+    "opens": null,
+    "completedAt": "2026-12-01T04:14:08.269Z"
   },
   "cs_225_potd_dec_01__20261201_2359": {
     "id": "cs_225_potd_dec_01__20261201_2359",
@@ -624,8 +625,9 @@
     "start": null,
     "allday": false,
     "end": null,
-    "completed": false,
-    "opens": null
+    "completed": true,
+    "opens": null,
+    "completedAt": "2026-12-01T04:14:09.831Z"
   },
   "cs_225_potd_dec_02__20261202_2359": {
     "id": "cs_225_potd_dec_02__20261202_2359",
@@ -638,8 +640,9 @@
     "start": null,
     "allday": false,
     "end": null,
-    "completed": false,
-    "opens": null
+    "completed": true,
+    "opens": null,
+    "completedAt": "2026-12-01T04:14:11.783Z"
   },
   "cs_225_potd_dec_03__20261203_2359": {
     "id": "cs_225_potd_dec_03__20261203_2359",
@@ -652,8 +655,9 @@
     "start": null,
     "allday": false,
     "end": null,
-    "completed": false,
-    "opens": null
+    "completed": true,
+    "opens": null,
+    "completedAt": "2026-12-01T04:14:14.322Z"
   },
   "cs_225_potd_dec_04__20261204_2359": {
     "id": "cs_225_potd_dec_04__20261204_2359",
@@ -930,8 +934,9 @@
     "start": null,
     "allday": false,
     "end": null,
-    "completed": false,
-    "opens": "2026-11-09T00:00:00-06:00"
+    "completed": true,
+    "opens": "2026-11-09T00:00:00-06:00",
+    "completedAt": "2026-12-01T04:14:05.209Z"
   },
   "cs_225_labec0_lab_trees_extra_credit__20261007_2359": {
     "id": "cs_225_labec0_lab_trees_extra_credit__20261007_2359",
