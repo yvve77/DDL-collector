@@ -1752,7 +1752,8 @@
     "allday": false,
     "end": null,
     "opens": null,
-    "completed": false
+    "completed": true,
+    "completedAt": "2026-12-03T04:28:29.985Z"
   },
   "bioe_210_grading_grading_week_of_nov_16__20261119_2359": {
     "id": "bioe_210_grading_grading_week_of_nov_16__20261119_2359",
@@ -1766,7 +1767,8 @@
     "allday": false,
     "end": null,
     "opens": null,
-    "completed": false
+    "completed": true,
+    "completedAt": "2026-12-03T04:28:31.475Z"
   },
   "bioe_210_grading_grading_week_of_nov_30__20261203_2359": {
     "id": "bioe_210_grading_grading_week_of_nov_30__20261203_2359",
