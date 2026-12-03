@@ -715,8 +715,9 @@
     "start": null,
     "allday": false,
     "end": null,
-    "completed": false,
-    "opens": null
+    "completed": true,
+    "opens": null,
+    "completedAt": "2026-12-03T04:29:40.309Z"
   },
   "cs_225_lab_week_of_sep_21__20260927_2359": {
     "id": "cs_225_lab_week_of_sep_21__20260927_2359",
@@ -1981,6 +1982,7 @@
     "allday": false,
     "end": null,
     "opens": null,
-    "completed": false
+    "completed": true,
+    "completedAt": "2026-12-03T04:29:37.700Z"
   }
 }
