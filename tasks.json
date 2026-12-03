@@ -842,7 +842,7 @@
     "id": "cs_225_lab_week_of_nov_30__20261206_2359",
     "title": "Lab (week of Nov 30)",
     "course": "CS 225",
-    "due": "2026-12-06T23:59:00-06:00",
+    "due": "2026-12-04T05:59:00.000Z",
     "source": "PrairieLearn",
     "url": "https://us.prairielearn.com",
     "kind": "lab",
@@ -850,7 +850,9 @@
     "allday": false,
     "end": null,
     "completed": false,
-    "opens": null
+    "opens": null,
+    "notes": "",
+    "edited": true
   },
   "cs_225_mp1_mp_lists__20260928_2359": {
     "id": "cs_225_mp1_mp_lists__20260928_2359",
