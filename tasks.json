@@ -1478,8 +1478,9 @@
     "start": null,
     "allday": false,
     "end": null,
-    "completed": false,
-    "opens": null
+    "completed": true,
+    "opens": null,
+    "completedAt": "2026-12-07T03:47:09.377Z"
   },
   "danc_340_module_3_quiz__20261004_2359": {
     "id": "danc_340_module_3_quiz__20261004_2359",
@@ -1955,7 +1956,8 @@
     "allday": false,
     "end": null,
     "opens": null,
-    "completed": false
+    "completed": true,
+    "completedAt": "2026-12-07T03:47:07.600Z"
   },
   "cpsc_131_paper_2": {
     "id": "cpsc_131_paper_2",
