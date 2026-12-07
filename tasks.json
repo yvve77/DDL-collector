@@ -1658,8 +1658,9 @@
     "start": null,
     "allday": false,
     "end": null,
-    "completed": false,
-    "opens": null
+    "completed": true,
+    "opens": null,
+    "completedAt": "2026-12-07T04:47:20.524Z"
   },
   "danc_340_project_3_final_synthesis__20261213_2359": {
     "id": "danc_340_project_3_final_synthesis__20261213_2359",
