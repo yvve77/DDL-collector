@@ -1061,8 +1061,9 @@
     "start": "2026-12-06T00:00:00-06:00",
     "allday": true,
     "end": null,
-    "completed": false,
-    "opens": null
+    "completed": true,
+    "opens": null,
+    "completedAt": "2026-12-09T23:31:10.536Z"
   },
   "cs_225_final_exam__20261217_2359": {
     "id": "cs_225_final_exam__20261217_2359",
@@ -1673,8 +1674,9 @@
     "start": null,
     "allday": false,
     "end": null,
-    "completed": false,
-    "opens": null
+    "completed": true,
+    "opens": null,
+    "completedAt": "2026-12-09T23:31:12.944Z"
   },
   "admin_last_day_to_drop_without_a_w__20261016_2359": {
     "id": "admin_last_day_to_drop_without_a_w__20261016_2359",
@@ -1808,7 +1810,8 @@
     "allday": false,
     "end": null,
     "opens": null,
-    "completed": false
+    "completed": true,
+    "completedAt": "2026-12-09T23:31:14.582Z"
   },
   "cs_arg_guided_reading_nov_06__20261106_1800": {
     "id": "cs_arg_guided_reading_nov_06__20261106_1800",
